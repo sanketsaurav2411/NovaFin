@@ -1,0 +1,7 @@
+Friction_Scenario,n_trades,trade_rate,hit_rate,gross_mean_bps,net_mean_bps,gross_cum_pct,net_cum_pct,max_dd_pct
+"Gross (Zero Spread, 0 bps)",5712,0.239,0.8309,4.886,4.886,279.06,279.06,-0.184
+Half-Spread + 0 bps Fee/Slippage,5712,0.239,0.8309,4.886,4.136,279.06,236.275,-0.205
+Half-Spread + 1 bps Fee/Slippage,5712,0.239,0.8309,4.886,3.136,279.06,179.155,-0.253
+Half-Spread + 2 bps Fee/Slippage,5712,0.239,0.8309,4.886,2.136,279.06,122.035,-0.336
+Half-Spread + 5 bps Fee/Slippage,5712,0.239,0.8309,4.886,-0.864,279.06,-49.325,-50.806
+Half-Spread + 10 bps Fee/Slippage,5712,0.239,0.8309,4.886,-5.864,279.06,-334.925,-334.925

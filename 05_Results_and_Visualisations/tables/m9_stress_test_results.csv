@@ -1,0 +1,4 @@
+Scenario,Corporate Lending,Retail Lending,Digital Banking,Wealth Management,Equity Investments,HFT Pilot,Derivatives Hedging,Liquidity Reserve,Total_Enterprise_PnL_Cr,Enterprise_Return_Pct,Ending_Capital_Cr
+Base,9.83,25.28,37.19,32.32,8.68,0.0,-1.56,16.25,127.99,12.8,1127.99
+Downside,6.7,17.22,31.19,29.32,-7.5,0.0,3.44,16.25,96.62,9.66,1096.62
+Severe Stress,-0.01,-0.05,25.19,24.82,-15.0,0.0,10.94,16.25,62.14,6.21,1062.14

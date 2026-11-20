@@ -1,0 +1,217 @@
+{
+  "project_name": "NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support",
+  "course": "IIT Bombay ePGD AI & Data Science — Machine Learning for Finance (MLF)",
+  "group": "Group 5",
+  "random_seed": 42,
+  "board_capital_crore": 1000.0,
+  "currency_conversions": {
+    "inr_per_lakh": 100000.0,
+    "lakh_per_crore": 100.0,
+    "inr_per_crore": 10000000.0
+  },
+  "datasets": {
+    "strategic_initiatives": {
+      "canonical_filename": "strategic_initiatives.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_strategic_initiatives_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_LAKH",
+      "monetary_columns": [
+        "Initial_Investment",
+        "Revenue_Year1",
+        "Revenue_Year2",
+        "Revenue_Year3",
+        "Operating_Cost"
+      ],
+      "id_columns": ["Initiative_ID"],
+      "target_column": "Historical_Success"
+    },
+    "nova_loans": {
+      "canonical_filename": "nova_loans.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_loans_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_RAW",
+      "monetary_columns": [
+        "Annual_Income",
+        "Existing_Loan",
+        "Loan_Amount",
+        "Collateral_Value"
+      ],
+      "id_columns": ["Customer_ID"],
+      "target_column": "Default_Flag"
+    },
+    "nova_transactions": {
+      "canonical_filename": "nova_transactions.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_transactions_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_RAW",
+      "monetary_columns": [
+        "Amount",
+        "Historical_Avg_Transaction"
+      ],
+      "id_columns": ["Transaction_ID", "Customer_ID"],
+      "target_column": "Fraud_Flag"
+    },
+    "nova_customers": {
+      "canonical_filename": "nova_customers.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_customers_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_RAW",
+      "monetary_columns": [
+        "Annual_Income",
+        "Account_Balance",
+        "Loan_Balance",
+        "Investment_Balance",
+        "Estimated_CLV"
+      ],
+      "id_columns": ["Customer_ID"],
+      "target_column": "Churn_Flag"
+    },
+    "nova_market_data": {
+      "canonical_filename": "nova_market_data.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_market_data_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_PER_SHARE",
+      "monetary_columns": ["Open", "High", "Low", "Close"],
+      "id_columns": ["Ticker", "Date"],
+      "target_column": "Return"
+    },
+    "nova_hft_orderbook": {
+      "canonical_filename": "nova_hft_orderbook.csv",
+      "alt_filenames": [
+        "nova_hft_orderbook.zip",
+        "MLF_Machine Learning for Finance_nova_hft_orderbook_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_PER_SHARE",
+      "monetary_columns": [
+        "Bid_Price_1", "Ask_Price_1",
+        "Bid_Price_2", "Ask_Price_2",
+        "Bid_Price_3", "Ask_Price_3",
+        "Last_Price", "Mid_Price", "Spread", "Microprice"
+      ],
+      "id_columns": ["Timestamp", "Trading_Day", "Stock"],
+      "target_column": "Price_Move_Class",
+      "forbidden_leakage_columns": ["Future_Return_100ms", "Future_Price_100ms"]
+    },
+    "nova_options": {
+      "canonical_filename": "nova_options.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_options_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_PER_SHARE",
+      "monetary_columns": ["Strike", "Spot", "Black_Scholes_Price", "Market_Price"],
+      "id_columns": ["Option_ID"],
+      "target_column": "Market_Price"
+    },
+    "nova_liquidity": {
+      "canonical_filename": "nova_liquidity.csv",
+      "alt_filenames": [
+        "MLF_Machine Learning for Finance_nova_liquidity_csv_to_txt.txt"
+      ],
+      "monetary_unit": "INR_LAKH",
+      "monetary_columns": [
+        "Deposits", "Loan_Disbursements", "Loan_Repayments",
+        "Wholesale_Funding", "Securities_Holdings", "Cash",
+        "Expected_Inflows", "Expected_Outflows", "Liquidity_Gap", "Liquidity_Buffer"
+      ],
+      "id_columns": ["Date"],
+      "target_column": "Liquidity_Gap",
+      "optional_supporting": true
+    }
+  },
+  "financial_assumptions": {
+    "risk_free_rate_annual": 0.065,
+    "module_1": {
+      "wacc_base": 0.12,
+      "wacc_sensitivity_grid": [0.08, 0.10, 0.12, 0.14, 0.16],
+      "failure_recovery_base": 0.25,
+      "failure_recovery_grid": [0.0, 0.25, 0.50],
+      "operating_cost_assumption": "annual_recurring_3yr",
+      "terminal_value_multiple_base": 3.0,
+      "terminal_value_multiple_grid": [0.0, 2.0, 3.0, 4.0, 5.0],
+      "sub_budget_lakh": 10000.0,
+      "max_bu_share": 0.35
+    },
+    "module_2": {
+      "lgd_base": 0.40,
+      "lgd_sensitivity_grid": [0.30, 0.40, 0.50, 0.60],
+      "collateral_haircut_recovery": 0.65,
+      "collateral_lgd_floor": 0.15,
+      "pd_bands": [
+        {"name": "Low", "min": 0.0, "max": 0.05},
+        {"name": "Medium", "min": 0.05, "max": 0.15},
+        {"name": "High", "min": 0.15, "max": 0.30},
+        {"name": "Very High", "min": 0.30, "max": 1.01}
+      ],
+      "deposit_cost_rate": 0.048,
+      "servicing_opex_rate": 0.010,
+      "funding_and_opex_rate": 0.065
+    },
+    "module_3": {
+      "missed_fraud_cost_inr": 10000.0,
+      "false_positive_cost_inr": 500.0,
+      "train_fraction": 0.60,
+      "val_fraction": 0.20,
+      "test_fraction": 0.20
+    },
+    "module_4": {
+      "contact_capacity": 1000,
+      "test_size": 0.25,
+      "clv_high_quantile": 0.50
+    },
+    "module_5": {
+      "forward_horizon_days": 21,
+      "initial_train_days": 252,
+      "purge_embargo_days": 21,
+      "top_k_stocks": 5
+    },
+    "module_6": {
+      "rebalance_frequency_days": 21,
+      "cov_lookback_days": 252,
+      "tx_cost_bps_one_way": 15.0,
+      "tx_cost_bps_grid": [0.0, 10.0, 15.0, 25.0, 50.0],
+      "max_stock_weight": 0.25,
+      "max_sector_weight": 0.40,
+      "risk_aversion_gamma": 3.0,
+      "risk_aversion_grid": [1.0, 3.0, 5.0, 10.0]
+    },
+    "module_7": {
+      "train_days": 12,
+      "val_days": 4,
+      "test_days": 4,
+      "cost_bps_grid": [0.0, 1.0, 2.0, 5.0, 10.0],
+      "include_half_spread_cost": true
+    },
+    "module_8": {
+      "dividend_yield_q": 0.0,
+      "test_underlying_count": 3,
+      "illustrative_contract_multiplier": 100,
+      "illustrative_option_contracts": 50
+    },
+    "module_9": {
+      "min_liquidity_reserve_crore": 100.0,
+      "max_liquidity_reserve_crore": 250.0,
+      "max_corporate_lending_crore": 350.0,
+      "max_retail_lending_crore": 350.0,
+      "max_total_lending_crore": 550.0,
+      "lending_equity_leverage_multiplier": 4.0,
+      "max_digital_banking_crore": 200.0,
+      "max_wealth_management_crore": 150.0,
+      "max_equity_crore": 200.0,
+      "equity_alpha_shrinkage": 0.25,
+      "max_hft_pilot_crore": 20.0,
+      "min_hedging_ratio_of_equity": 0.15,
+      "max_hedging_ratio_of_equity": 0.25,
+      "max_hedging_crore": 55.0,
+      "risk_aversion_lambda_grid": {
+        "Conservative": 2.5,
+        "Balanced": 1.25,
+        "Growth": 0.6
+      }
+    }
+  }
+}

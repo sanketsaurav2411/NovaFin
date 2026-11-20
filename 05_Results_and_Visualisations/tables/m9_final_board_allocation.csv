@@ -1,0 +1,10 @@
+Allocation_Category,Capital_INR_Crore,Share_Pct,Expected_Annual_Return_Pct,Expected_Annual_Value_INR_Crore,Key_Risk_and_Control
+Corporate Lending,91.88,9.19,10.69,9.83,"Calibrated PD bands, ECL cap, collateral floor, sector limits"
+Retail Lending,245.62,24.56,10.29,25.28,"Calibrated PD/ECL cutoffs, DTI <= 55%, granular diversification"
+Digital Banking,200.0,20.0,18.59,37.19,"Milestone funding gates, M3 cost-optimal fraud engine, drift alerts"
+Wealth Management,150.0,15.0,21.55,32.32,"Top-1,000 RM queue, A/B retention uplift pilot, suitability controls"
+Equity Investments,50.0,5.0,17.36,8.68,"Ledoit-Wolf MVO, 25% stock / 40% sector caps, monthly CVaR monitor"
+HFT Pilot,0.0,0.0,3.14,0.0,"Strict timestamp gate, exposure cap, automated latency/loss kill switch"
+Derivatives Hedging,12.5,1.25,-12.49,-1.56,"5%-OTM protective puts (100% equity hedged) + margin reserve, Greek limits"
+Liquidity Reserve,250.0,25.0,6.5,16.25,"ALM floor grounded in liquidity-gap stress, HQLA G-Sec/T-Bill buffer"
+TOTAL,1000.0,100.0,12.8,127.99,"Reconciles exactly to ₹1,000.00 Crore Board mandate"

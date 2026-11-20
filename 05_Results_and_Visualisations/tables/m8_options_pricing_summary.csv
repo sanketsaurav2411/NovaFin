@@ -1,0 +1,7 @@
+Model,MAE,RMSE,MedAE,R2
+Benchmark: Black-Scholes (q=0),5.8551,9.7413,2.981,0.9978
+Track B — Hybrid BS + XGB Residual,6.003,10.0681,3.0883,0.9976
+Track A — MLP_NeuralNet_Standalone,8.3922,12.3085,5.5804,0.9964
+Track A — XGBoost_Standalone,10.8281,16.9833,6.3327,0.9932
+Track A — RandomForest_Standalone,15.1035,25.2279,7.9584,0.985
+Track A — Ridge_Standalone,45.5198,63.8152,34.2987,0.9038

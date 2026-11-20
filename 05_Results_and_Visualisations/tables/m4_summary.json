@@ -1,0 +1,136 @@
+{
+  "module": "Module_04_Customer_Analytics",
+  "dataset_rows": 5000,
+  "churn_positives": 89,
+  "churn_prevalence": 0.0178,
+  "best_churn_model": "Logistic_Balanced",
+  "best_clv_model": "Ridge_L2",
+  "churn_cv_summary": [
+    {
+      "Model": "Logistic_Balanced",
+      "CV_ROC_AUC_Mean": 0.5582174549979547,
+      "CV_ROC_AUC_Std": 0.07792537788851828,
+      "CV_PR_AUC_Mean": 0.04087256108305232,
+      "CV_PR_AUC_Std": 0.02626091864110296,
+      "CV_BalAcc_Mean": 0.5647059178653921
+    },
+    {
+      "Model": "RandomForest_Constrained",
+      "CV_ROC_AUC_Mean": 0.5123517170694327,
+      "CV_ROC_AUC_Std": 0.05585298305142611,
+      "CV_PR_AUC_Mean": 0.02786678722789177,
+      "CV_PR_AUC_Std": 0.0068434257526747136,
+      "CV_BalAcc_Mean": 0.5122495232703702
+    },
+    {
+      "Model": "XGBoost_Constrained",
+      "CV_ROC_AUC_Mean": 0.5030024971783571,
+      "CV_ROC_AUC_Std": 0.05916771129363705,
+      "CV_PR_AUC_Mean": 0.024382574856214038,
+      "CV_PR_AUC_Std": 0.005677847813662859,
+      "CV_BalAcc_Mean": 0.5124907923841246
+    },
+    {
+      "Model": "Prior_Baseline",
+      "CV_ROC_AUC_Mean": 0.5,
+      "CV_ROC_AUC_Std": 0.0,
+      "CV_PR_AUC_Mean": 0.017866666666666666,
+      "CV_PR_AUC_Std": 0.000653197264742182,
+      "CV_BalAcc_Mean": 0.5
+    }
+  ],
+  "clv_test_metrics": [
+    {
+      "Model": "Ridge_L2",
+      "MAE": 121.6292,
+      "RMSE": 202.6439,
+      "MedAE": 91.9653,
+      "R2": 1.0
+    },
+    {
+      "Model": "XGBoost_LogTarget",
+      "MAE": 2232.361,
+      "RMSE": 6498.4371,
+      "MedAE": 1196.6836,
+      "R2": 0.9804
+    },
+    {
+      "Model": "XGBoost_Reg",
+      "MAE": 1912.8162,
+      "RMSE": 6558.4481,
+      "MedAE": 992.1232,
+      "R2": 0.98
+    },
+    {
+      "Model": "RandomForest_Reg",
+      "MAE": 3555.4922,
+      "RMSE": 8157.6945,
+      "MedAE": 1950.8415,
+      "R2": 0.9691
+    },
+    {
+      "Model": "ElasticNet",
+      "MAE": 5976.6575,
+      "RMSE": 10085.9502,
+      "MedAE": 4243.5601,
+      "R2": 0.9528
+    },
+    {
+      "Model": "Mean_Baseline",
+      "MAE": 33550.5862,
+      "RMSE": 46447.7561,
+      "MedAE": 27283.8484,
+      "R2": -0.0011
+    },
+    {
+      "Model": "Median_Baseline",
+      "MAE": 32473.2133,
+      "RMSE": 48140.3187,
+      "MedAE": 22501.295,
+      "R2": -0.0754
+    }
+  ],
+  "total_portfolio_clv_crore": 32.807735531428364,
+  "total_expected_at_risk_clv_crore": 0.5886715344155927,
+  "top1000_expected_at_risk_clv_crore": 0.25033068035426054,
+  "top1000_clv_pool_crore": 13.625894500267231,
+  "top1000_share_of_total_at_risk": 0.4252467899654395,
+  "quadrant_summary": [
+    {
+      "Segment": "Protect",
+      "Customers": 1832,
+      "Actual_Churners": 34,
+      "Observed_Churn_Rate": 0.018558951965065504,
+      "Mean_Pred_Churn": 0.017374376247632446,
+      "Total_Pred_CLV_Crore": 17.044217675009875,
+      "Total_At_Risk_Value_Crore": 0.2935200847435413
+    },
+    {
+      "Segment": "Priority retention",
+      "Customers": 668,
+      "Actual_Churners": 13,
+      "Observed_Churn_Rate": 0.019461077844311378,
+      "Mean_Pred_Churn": 0.0195278499486996,
+      "Total_Pred_CLV_Crore": 7.4029303574876755,
+      "Total_At_Risk_Value_Crore": 0.14683911872127645
+    },
+    {
+      "Segment": "Maintain",
+      "Customers": 2168,
+      "Actual_Churners": 38,
+      "Observed_Churn_Rate": 0.017527675276752766,
+      "Mean_Pred_Churn": 0.01738834146710538,
+      "Total_Pred_CLV_Crore": 7.197044294203736,
+      "Total_At_Risk_Value_Crore": 0.12528853463352993
+    },
+    {
+      "Segment": "Low-cost intervention",
+      "Customers": 332,
+      "Actual_Churners": 4,
+      "Observed_Churn_Rate": 0.012048192771084338,
+      "Mean_Pred_Churn": 0.01972298468526279,
+      "Total_Pred_CLV_Crore": 1.1635432047270746,
+      "Total_At_Risk_Value_Crore": 0.023023796317245104
+    }
+  ]
+}
