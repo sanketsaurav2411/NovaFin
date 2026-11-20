@@ -1,0 +1,150 @@
+{
+  "module": "Module_09_Integrated_Capital_Allocation",
+  "board_capital_crore": 1000.0,
+  "recommended_stance": "Balanced",
+  "liquidity_reserve_floor_crore": 100.0,
+  "used_optional_liquidity_overlay": true,
+  "hft_pilot_allowed": true,
+  "recommended_allocation": [
+    {
+      "Allocation_Category": "Corporate Lending",
+      "Capital_INR_Crore": 91.88,
+      "Share_Pct": 9.19,
+      "Expected_Annual_Return_Pct": 10.69,
+      "Expected_Annual_Value_INR_Crore": 9.83,
+      "Key_Risk_and_Control": "Calibrated PD bands, ECL cap, collateral floor, sector limits"
+    },
+    {
+      "Allocation_Category": "Retail Lending",
+      "Capital_INR_Crore": 245.62,
+      "Share_Pct": 24.56,
+      "Expected_Annual_Return_Pct": 10.29,
+      "Expected_Annual_Value_INR_Crore": 25.28,
+      "Key_Risk_and_Control": "Calibrated PD/ECL cutoffs, DTI <= 55%, granular diversification"
+    },
+    {
+      "Allocation_Category": "Digital Banking",
+      "Capital_INR_Crore": 200.0,
+      "Share_Pct": 20.0,
+      "Expected_Annual_Return_Pct": 18.59,
+      "Expected_Annual_Value_INR_Crore": 37.19,
+      "Key_Risk_and_Control": "Milestone funding gates, M3 cost-optimal fraud engine, drift alerts"
+    },
+    {
+      "Allocation_Category": "Wealth Management",
+      "Capital_INR_Crore": 150.0,
+      "Share_Pct": 15.0,
+      "Expected_Annual_Return_Pct": 21.55,
+      "Expected_Annual_Value_INR_Crore": 32.32,
+      "Key_Risk_and_Control": "Top-1,000 RM queue, A/B retention uplift pilot, suitability controls"
+    },
+    {
+      "Allocation_Category": "Equity Investments",
+      "Capital_INR_Crore": 50.0,
+      "Share_Pct": 5.0,
+      "Expected_Annual_Return_Pct": 17.36,
+      "Expected_Annual_Value_INR_Crore": 8.68,
+      "Key_Risk_and_Control": "Ledoit-Wolf MVO, 25% stock / 40% sector caps, monthly CVaR monitor"
+    },
+    {
+      "Allocation_Category": "HFT Pilot",
+      "Capital_INR_Crore": 0.0,
+      "Share_Pct": 0.0,
+      "Expected_Annual_Return_Pct": 3.14,
+      "Expected_Annual_Value_INR_Crore": 0.0,
+      "Key_Risk_and_Control": "Strict timestamp gate, exposure cap, automated latency/loss kill switch"
+    },
+    {
+      "Allocation_Category": "Derivatives Hedging",
+      "Capital_INR_Crore": 12.5,
+      "Share_Pct": 1.25,
+      "Expected_Annual_Return_Pct": -12.49,
+      "Expected_Annual_Value_INR_Crore": -1.56,
+      "Key_Risk_and_Control": "5%-OTM protective puts (100% equity hedged) + margin reserve, Greek limits"
+    },
+    {
+      "Allocation_Category": "Liquidity Reserve",
+      "Capital_INR_Crore": 250.0,
+      "Share_Pct": 25.0,
+      "Expected_Annual_Return_Pct": 6.5,
+      "Expected_Annual_Value_INR_Crore": 16.25,
+      "Key_Risk_and_Control": "ALM floor grounded in liquidity-gap stress, HQLA G-Sec/T-Bill buffer"
+    }
+  ],
+  "stance_summaries": [
+    {
+      "Board_Stance": "Conservative",
+      "Lambda": 2.5,
+      "Total_Capital_Cr": 1000.0,
+      "Exp_Annual_Net_Return_Cr": 127.67,
+      "Exp_Annual_Return_Pct": 12.77,
+      "Enterprise_Vol_Cr": 46.35,
+      "Enterprise_95VaR_Cr": 76.24,
+      "Enterprise_Sharpe": 1.352
+    },
+    {
+      "Board_Stance": "Balanced",
+      "Lambda": 1.25,
+      "Total_Capital_Cr": 1000.0,
+      "Exp_Annual_Net_Return_Cr": 127.99,
+      "Exp_Annual_Return_Pct": 12.8,
+      "Enterprise_Vol_Cr": 46.44,
+      "Enterprise_95VaR_Cr": 76.39,
+      "Enterprise_Sharpe": 1.356
+    },
+    {
+      "Board_Stance": "Growth",
+      "Lambda": 0.6,
+      "Total_Capital_Cr": 1000.0,
+      "Exp_Annual_Net_Return_Cr": 128.23,
+      "Exp_Annual_Return_Pct": 12.82,
+      "Enterprise_Vol_Cr": 46.64,
+      "Enterprise_95VaR_Cr": 76.72,
+      "Enterprise_Sharpe": 1.356
+    }
+  ],
+  "stress_test_results": [
+    {
+      "Scenario": "Base",
+      "Corporate Lending": 9.83,
+      "Retail Lending": 25.28,
+      "Digital Banking": 37.19,
+      "Wealth Management": 32.32,
+      "Equity Investments": 8.68,
+      "HFT Pilot": 0.0,
+      "Derivatives Hedging": -1.56,
+      "Liquidity Reserve": 16.25,
+      "Total_Enterprise_PnL_Cr": 127.99,
+      "Enterprise_Return_Pct": 12.8,
+      "Ending_Capital_Cr": 1127.99
+    },
+    {
+      "Scenario": "Downside",
+      "Corporate Lending": 6.7,
+      "Retail Lending": 17.22,
+      "Digital Banking": 31.19,
+      "Wealth Management": 29.32,
+      "Equity Investments": -7.5,
+      "HFT Pilot": 0.0,
+      "Derivatives Hedging": 3.44,
+      "Liquidity Reserve": 16.25,
+      "Total_Enterprise_PnL_Cr": 96.62,
+      "Enterprise_Return_Pct": 9.66,
+      "Ending_Capital_Cr": 1096.62
+    },
+    {
+      "Scenario": "Severe Stress",
+      "Corporate Lending": -0.01,
+      "Retail Lending": -0.05,
+      "Digital Banking": 25.19,
+      "Wealth Management": 24.82,
+      "Equity Investments": -15.0,
+      "HFT Pilot": 0.0,
+      "Derivatives Hedging": 10.94,
+      "Liquidity Reserve": 16.25,
+      "Total_Enterprise_PnL_Cr": 62.14,
+      "Enterprise_Return_Pct": 6.21,
+      "Ending_Capital_Cr": 1062.14
+    }
+  ]
+}

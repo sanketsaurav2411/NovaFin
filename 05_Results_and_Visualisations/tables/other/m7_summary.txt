@@ -1,0 +1,119 @@
+{
+  "module": "Module_07_HFT_Orderbook",
+  "dataset_rows": 120000,
+  "duplicate_timestamp_stock_keys": 60224,
+  "selected_model": "Multinomial_Logistic",
+  "model_metrics": [
+    {
+      "Model": "Multinomial_Logistic",
+      "Val_Macro_F1": 0.4438,
+      "Val_Bal_Acc": 0.4861,
+      "Val_LogLoss": 0.8952,
+      "Test_Macro_F1": 0.4402,
+      "Test_Bal_Acc": 0.4841,
+      "Test_LogLoss": 0.9067
+    },
+    {
+      "Model": "RandomForest_LOB",
+      "Val_Macro_F1": 0.4429,
+      "Val_Bal_Acc": 0.4851,
+      "Val_LogLoss": 0.8963,
+      "Test_Macro_F1": 0.4394,
+      "Test_Bal_Acc": 0.4831,
+      "Test_LogLoss": 0.9086
+    },
+    {
+      "Model": "LightGBM_LOB",
+      "Val_Macro_F1": 0.4421,
+      "Val_Bal_Acc": 0.4842,
+      "Val_LogLoss": 0.8985,
+      "Test_Macro_F1": 0.4396,
+      "Test_Bal_Acc": 0.4833,
+      "Test_LogLoss": 0.9103
+    },
+    {
+      "Model": "Majority_Baseline",
+      "Val_Macro_F1": 0.1992,
+      "Val_Bal_Acc": 0.3333,
+      "Val_LogLoss": 20.6831,
+      "Test_Macro_F1": 0.1955,
+      "Test_Bal_Acc": 0.3333,
+      "Test_LogLoss": 21.0865
+    }
+  ],
+  "val_selected_tau": 0.7,
+  "val_selected_margin": 0.25,
+  "test_gross_mean_bps": 4.886,
+  "test_net_mean_bps_halfspread_plus_1bp": 3.136,
+  "test_trade_count": 5712,
+  "test_hit_rate": 0.8309,
+  "net_proxy_positive_after_1bp": true,
+  "friction_sensitivity": [
+    {
+      "Friction_Scenario": "Gross (Zero Spread, 0 bps)",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": 4.886,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": 279.06,
+      "max_dd_pct": -0.184
+    },
+    {
+      "Friction_Scenario": "Half-Spread + 0 bps Fee/Slippage",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": 4.136,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": 236.275,
+      "max_dd_pct": -0.205
+    },
+    {
+      "Friction_Scenario": "Half-Spread + 1 bps Fee/Slippage",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": 3.136,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": 179.155,
+      "max_dd_pct": -0.253
+    },
+    {
+      "Friction_Scenario": "Half-Spread + 2 bps Fee/Slippage",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": 2.136,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": 122.035,
+      "max_dd_pct": -0.336
+    },
+    {
+      "Friction_Scenario": "Half-Spread + 5 bps Fee/Slippage",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": -0.864,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": -49.325,
+      "max_dd_pct": -50.806
+    },
+    {
+      "Friction_Scenario": "Half-Spread + 10 bps Fee/Slippage",
+      "n_trades": 5712,
+      "trade_rate": 0.239,
+      "hit_rate": 0.8309,
+      "gross_mean_bps": 4.886,
+      "net_mean_bps": -5.864,
+      "gross_cum_pct": 279.06,
+      "net_cum_pct": -334.925,
+      "max_dd_pct": -334.925
+    }
+  ]
+}

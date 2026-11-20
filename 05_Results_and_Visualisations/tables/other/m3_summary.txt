@@ -1,0 +1,73 @@
+{
+  "module": "Module_03_Fraud_Detection",
+  "dataset_rows": 30000,
+  "overall_fraud_rate": 0.0228,
+  "best_supervised_model": "RandomForest_Balanced",
+  "bayes_threshold": 0.047619047619047616,
+  "val_optimal_threshold": 0.06,
+  "test_span_days": 121.38,
+  "test_no_detect_cost_inr": 1440000.0,
+  "test_val_opt_cost_inr": 915000.0,
+  "test_savings_inr": 525000.0,
+  "annualized_savings_crore_sample_scale": 0.15786701339296427,
+  "test_alerts_per_day": 3.4600989236814086,
+  "test_recall_at_opt": 0.4861111111111111,
+  "test_precision_at_opt": 0.16666666666666666,
+  "fair_comparison_table": [
+    {
+      "Model": "RandomForest_Balanced (Cal)",
+      "Test_ROC_AUC": 0.8047,
+      "Test_PR_AUC": 0.1181,
+      "Recall@2.5%": 0.1667,
+      "Cost@2.5%_INR": 1263000.0,
+      "Recall@5.0%": 0.3056,
+      "Cost@5.0%_INR": 1128000.0,
+      "Recall@10.0%": 0.5417,
+      "Cost@10.0%_INR": 921000.0
+    },
+    {
+      "Model": "XGBoost_Weighted (Cal)",
+      "Test_ROC_AUC": 0.7888,
+      "Test_PR_AUC": 0.1074,
+      "Recall@2.5%": 0.1736,
+      "Cost@2.5%_INR": 1252500.0,
+      "Recall@5.0%": 0.3333,
+      "Cost@5.0%_INR": 1086000.0,
+      "Recall@10.0%": 0.5417,
+      "Cost@10.0%_INR": 921000.0
+    },
+    {
+      "Model": "Logistic_Balanced (Cal)",
+      "Test_ROC_AUC": 0.7754,
+      "Test_PR_AUC": 0.096,
+      "Recall@2.5%": 0.1389,
+      "Cost@2.5%_INR": 1305000.0,
+      "Recall@5.0%": 0.2778,
+      "Cost@5.0%_INR": 1170000.0,
+      "Recall@10.0%": 0.4722,
+      "Cost@10.0%_INR": 1026000.0
+    },
+    {
+      "Model": "IsolationForest (Normal-Only)",
+      "Test_ROC_AUC": 0.7043,
+      "Test_PR_AUC": 0.0873,
+      "Recall@2.5%": 0.1597,
+      "Cost@2.5%_INR": 1273500.0,
+      "Recall@5.0%": 0.2847,
+      "Cost@5.0%_INR": 1159500.0,
+      "Recall@10.0%": 0.3958,
+      "Cost@10.0%_INR": 1141500.0
+    },
+    {
+      "Model": "IsolationForest (All-Train)",
+      "Test_ROC_AUC": 0.6853,
+      "Test_PR_AUC": 0.0838,
+      "Recall@2.5%": 0.1458,
+      "Cost@2.5%_INR": 1294500.0,
+      "Recall@5.0%": 0.2569,
+      "Cost@5.0%_INR": 1201500.0,
+      "Recall@10.0%": 0.3194,
+      "Cost@10.0%_INR": 1257000.0
+    }
+  ]
+}

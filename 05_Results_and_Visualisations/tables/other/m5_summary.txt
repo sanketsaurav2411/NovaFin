@@ -1,0 +1,83 @@
+{
+  "module": "Module_05_Equity_Markets",
+  "tickers": 15,
+  "rebalance_months": 50,
+  "forward_horizon_days": 21,
+  "purge_embargo_days": 21,
+  "ohlc_integrity_pass_rate": 0.47751086707847173,
+  "selected_model": "XGBoost",
+  "model_evaluation": [
+    {
+      "Model": "Zero_Baseline",
+      "OOS_MAE": 0.06551,
+      "OOS_RMSE": 0.08342,
+      "Dir_HitRate": NaN,
+      "Mean_Rank_IC": 0.0,
+      "IC_IR": 0.0,
+      "Pct_Pos_IC_Months": 0.0,
+      "Top5_Mean_21D_Ret": 0.0118,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": 0.0
+    },
+    {
+      "Model": "HistMean_Baseline",
+      "OOS_MAE": 0.06587,
+      "OOS_RMSE": 0.08382,
+      "Dir_HitRate": 0.536,
+      "Mean_Rank_IC": -0.0009,
+      "IC_IR": -0.003,
+      "Pct_Pos_IC_Months": 50.0,
+      "Top5_Mean_21D_Ret": 0.007,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": -0.0047
+    },
+    {
+      "Model": "XGBoost",
+      "OOS_MAE": 0.06661,
+      "OOS_RMSE": 0.08405,
+      "Dir_HitRate": 0.5067,
+      "Mean_Rank_IC": -0.0144,
+      "IC_IR": -0.0635,
+      "Pct_Pos_IC_Months": 42.0,
+      "Top5_Mean_21D_Ret": 0.0172,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": 0.0046
+    },
+    {
+      "Model": "Ridge_PlusSynthMacro",
+      "OOS_MAE": 0.06659,
+      "OOS_RMSE": 0.08427,
+      "Dir_HitRate": 0.5093,
+      "Mean_Rank_IC": -0.0207,
+      "IC_IR": -0.0821,
+      "Pct_Pos_IC_Months": 50.0,
+      "Top5_Mean_21D_Ret": 0.0063,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": -0.0081
+    },
+    {
+      "Model": "RandomForest",
+      "OOS_MAE": 0.06649,
+      "OOS_RMSE": 0.08406,
+      "Dir_HitRate": 0.5187,
+      "Mean_Rank_IC": -0.0218,
+      "IC_IR": -0.0941,
+      "Pct_Pos_IC_Months": 44.0,
+      "Top5_Mean_21D_Ret": 0.0159,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": -0.0008
+    },
+    {
+      "Model": "Ridge_PriceVol",
+      "OOS_MAE": 0.06658,
+      "OOS_RMSE": 0.08421,
+      "Dir_HitRate": 0.4987,
+      "Mean_Rank_IC": -0.0291,
+      "IC_IR": -0.1117,
+      "Pct_Pos_IC_Months": 50.0,
+      "Top5_Mean_21D_Ret": 0.0084,
+      "EW15_Mean_21D_Ret": 0.0118,
+      "Top5_Minus_Bot5_Spread": -0.0076
+    }
+  ]
+}
