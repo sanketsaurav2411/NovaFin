@@ -1,7 +1,7 @@
 """Core financial calculations for the NovaFin MLF Capstone suite.
 
 All formulas are pure, deterministic, unit-testable, and aligned with the
-corrected assignment brief, Master Plan, and IIT Bombay MLF course notes.
+NovaFin quantitative specification and financial engineering standards.
 """
 
 from __future__ import annotations
@@ -84,7 +84,7 @@ def compute_going_concern_npv(
 
 
 def compute_expected_npv_simple(prob_success: float, npv_success: float) -> float:
-    """Assignment formula: Expected NPV = P(Success) * NPV."""
+    """Simple probability-weighted formula: Expected NPV = P(Success) * NPV."""
     return float(prob_success * npv_success)
 
 
@@ -107,7 +107,7 @@ def compute_expected_npv_two_state(
 # Module 2: Credit Risk — PD Banding, LGD, and ECL
 # ---------------------------------------------------------------------------
 def assign_pd_band(pd_value: float) -> str:
-    """Assign illustrative PD risk categories per the corrected assignment."""
+    """Assign illustrative PD risk categories per NovaFin underwriting policy."""
     if pd_value < 0.05:
         return "Low"
     if pd_value < 0.15:

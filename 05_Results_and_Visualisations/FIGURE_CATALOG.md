@@ -2,7 +2,7 @@
 
 All visual figures below are generated strictly from the **latest executed run** (`05_Results_and_Visualisations/tables/`, `20-11-2026`, `seed=42`).  
 - **`figures/` (30 PNGs):** Original notebook-exported charts produced directly by Google Colab execution of Modules 1–9 (preserved untouched).  
-- **`figures_publication/` (18 PNGs):** Newly generated 300-DPI executive Matplotlib figures via [`scripts/generate_publication_charts.py`](file:///d:/ePGD_AI_DS/S3_MLF/MLF_CapstoneProject_v2/scripts/generate_publication_charts.py), styled in NovaFin's locked editorial palette (`#F7F8F4` / `#246B4D` / `#43A86B` / `#D6AA55`).
+- **`figures_publication/` (18 PNGs):** Newly generated 300-DPI executive Matplotlib figures via [`scripts/generate_publication_charts.py`](../scripts/generate_publication_charts.py), styled in NovaFin's locked editorial palette (`#F7F8F4` / `#246B4D` / `#43A86B` / `#D6AA55`).
 
 ---
 

@@ -63,7 +63,7 @@ def resolve_dataset_path(
     project_root: Optional[Path] = None,
     custom_data_dir: Optional[str] = None,
 ) -> Path:
-    """Find a dataset file across canonical .csv, .zip, and faculty _csv_to_txt.txt names."""
+    """Find a dataset file across canonical .csv, .zip, and alternative _csv_to_txt.txt names."""
     root = project_root or resolve_project_root()
     ds_meta = config["datasets"][dataset_key]
     candidate_names = [ds_meta["canonical_filename"]] + ds_meta.get("alt_filenames", [])

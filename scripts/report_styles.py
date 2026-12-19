@@ -120,7 +120,7 @@ class ReportBuilder:
         hdr = sec.header.paragraphs[0]
         hdr.alignment = WD_ALIGN_PARAGRAPH.RIGHT
         r_h = hdr.add_run(
-            "NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support  |  IIT Bombay ePGD AI & DS"
+            "NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support"
         )
         r_h.font.name = "Calibri"
         r_h.font.size = Pt(8.3)

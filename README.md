@@ -1,8 +1,8 @@
 # NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support
 
-**IIT Bombay ePGD AI & Data Science — Machine Learning for Finance (MLF) Capstone Project**  
+**Machine Learning for Finance (MLF) — Integrated 9-Module Quantitative Decision Suite**  
 **Project Owner & Creator:** Sanket Saurav  
-**Authoritative Blueprint:** Corrected 9-Module Assignment Brief (`NovaFin_Group_Capstone_Project_CORRECTED.docx`) & Approved Master Plan (`NovaFin_MLF_Capstone_Master_Plan.docx`)
+**Authoritative Blueprint:** 9-Module Quantitative Architecture Specification & Approved Master Plan (`NovaFin_MLF_Capstone_Master_Plan.docx`)
 
 ---
 
@@ -106,7 +106,7 @@ Key safeguards built directly into code:
 2. **Place the raw datasets in `03_Datasets/`** — the loader (`src/data_utils.py`) automatically recognizes:
    - Canonical `.csv` names (`nova_loans.csv`, etc.),
    - Compressed `nova_hft_orderbook.zip`, **or**
-   - Faculty text-export filenames (`MLF_Machine Learning for Finance_*_csv_to_txt.txt`).
+   - Alternative text-export filenames (`MLF_Machine Learning for Finance_*_csv_to_txt.txt`).
    *(Note: Use the single master HFT export or `.zip`, never the 7 split part files simultaneously.)*
 3. **Open any notebook in Google Colab** from Google Drive.
    - Cell 1 automatically mounts Google Drive, detects `PROJECT_ROOT`, adds `src/` to `sys.path`, and installs only missing optional packages (`shap`, `xgboost`, `lightgbm`, `imbalanced-learn`).

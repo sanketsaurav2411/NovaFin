@@ -23,7 +23,7 @@ def build_cover_and_front_matter(rb: ReportBuilder, ctx: Dict[str, Any]) -> None
     p_inst = rb.doc.add_paragraph()
     p_inst.paragraph_format.space_before = Pt(8.0)
     p_inst.paragraph_format.space_after = Pt(14.0)
-    r_i = p_inst.add_run("INDIAN INSTITUTE OF TECHNOLOGY BOMBAY  |  ePGD IN ARTIFICIAL INTELLIGENCE & DATA SCIENCE")
+    r_i = p_inst.add_run("ENTERPRISE QUANTITATIVE FINANCE  |  MACHINE LEARNING DECISION ARCHITECTURE")
     r_i.bold = True
     r_i.font.size = Pt(10.0)
     r_i.font.color.rgb = RGB["forest"]
@@ -114,8 +114,8 @@ def build_cover_and_front_matter(rb: ReportBuilder, ctx: Dict[str, Any]) -> None
 
     # Document Control & Submission Metadata
     meta_rows = [
-        ["Programme & Track", "IIT Bombay — Executive Post Graduate Diploma in AI & Data Science (ePGD AI & DS)"],
-        ["Course & Mandate", "Machine Learning for Finance (MLF) — Capstone Project"],
+        ["Domain & Focus", "Quantitative Finance, Risk Analytics & Enterprise Capital Allocation"],
+        ["Project Mandate", "Machine Learning for Finance — Integrated 9-Module Decision Suite"],
         ["Project Owner & Creator", "Sanket Saurav"],
         ["Authoritative Scope", "Corrected 9-Module Brief (CORRECTED.docx) & Capstone Master Plan (Sec 4.1–5.3)"],
         ["Quantitative Lineage", "Verified Colab Execution (Modules 01–09, 190/190 Code Cells, Seed = 42, 0 Errors)"],
@@ -135,12 +135,12 @@ def build_cover_and_front_matter(rb: ReportBuilder, ctx: Dict[str, Any]) -> None
         kind="info",
     )
 
-    # Page 2: Academic Integrity + TOC + Nomenclature
+    # Page 2: Authorship Declaration + TOC + Nomenclature
     rb.page_break()
-    rb.h2("Academic Integrity Declaration & Quantitative Source Hierarchy")
+    rb.h2("Authorship Declaration & Quantitative Source Hierarchy")
     rb.body(
         "I declare that this Capstone Project Report represents original analytical and software engineering work designed, "
-        "implemented, and completed by Sanket Saurav for the IIT Bombay ePGD in AI & Data Science (Machine Learning for Finance). "
+        "implemented, and completed by Sanket Saurav as an end-to-end Machine Learning for Finance decision architecture. "
         "Every metric, statistical test, portfolio weight, and financial projection presented in prose and structured tables is "
         "programmatically extracted from the executed Google Colab notebook suite (04_Capstone_Notebooks/Module_01..09.ipynb, "
         "190/190 cells executed with random_seed = 42), standardized latest-run summary tables under "
@@ -300,20 +300,20 @@ def build_chapters_1_to_4(rb: ReportBuilder, ctx: Dict[str, Any], diag_map: Dict
         "in analytical Black–Scholes pricing (Module 8), and reconciling every output into one INR 1,000.00 Crore Board frontier (Module 9)."
     )
 
-    rb.h2("2.2 Curriculum Alignment & Reproducibility Architecture")
+    rb.h2("2.2 Quantitative Pillar Alignment & Reproducibility Architecture")
     course_rows = [
-        ["Week 1", "Finance as a Decision System; Unit Governance & Control Towers", "Enterprise Schema, Config Lock & M9 Framing"],
-        ["Weeks 3–4", "DCF, WACC, Terminal Franchise Value & Two-State ENPV", "Module 1 (Corporate Capital Budgeting & MILP)"],
-        ["Week 5", "PD/LGD/EAD/ECL, Platt Calibration, Fraud Cost & Isolation Forest", "Module 2 (Credit Risk) & Module 3 (Fraud Engine)"],
-        ["Week 6", "Customer Analytics, Rare-Event Churn, CLV & Top-K Lift", "Module 4 (2x2 Quadrant & Top-1,000 RM Queue)"],
-        ["Weeks 2, 7, 9", "Purged Walk-Forward CV, Markowitz, Ledoit–Wolf Shrinkage & Drag", "Module 5 (Equities) & Module 6 (MVO Backtest)"],
-        ["Weeks 10–12", "Limit-Order-Book OBI, Slippage Cliffs & Black–Scholes Greeks", "Module 7 (HFT Veto) & Module 8 (BSM & Put Floor)"],
+        ["Pillar 1: Decision Systems", "Finance as a Decision System; Unit Governance & Control Towers", "Enterprise Schema, Config Lock & M9 Framing"],
+        ["Pillar 2: Corporate Finance", "DCF, WACC, Terminal Franchise Value & Two-State ENPV", "Module 1 (Corporate Capital Budgeting & MILP)"],
+        ["Pillar 3: Credit & Fraud Risk", "PD/LGD/EAD/ECL, Platt Calibration, Fraud Cost & Isolation Forest", "Module 2 (Credit Risk) & Module 3 (Fraud Engine)"],
+        ["Pillar 4: Customer Analytics", "Customer Analytics, Rare-Event Churn, CLV & Top-K Lift", "Module 4 (2x2 Quadrant & Top-1,000 RM Queue)"],
+        ["Pillar 5: Equities & MPT", "Purged Walk-Forward CV, Markowitz, Ledoit–Wolf Shrinkage & Drag", "Module 5 (Equities) & Module 6 (MVO Backtest)"],
+        ["Pillar 6: Microstructure & Derivatives", "Limit-Order-Book OBI, Slippage Cliffs & Black–Scholes Greeks", "Module 7 (HFT Veto) & Module 8 (BSM & Put Floor)"],
     ]
     rb.styled_table(
-        "IIT Bombay ePGD MLF Curriculum Alignment Across NovaFin Modules",
-        ["Curriculum Module", "Core Quantitative & Financial Concepts", "Implemented Capstone Component"],
+        "Quantitative Finance Pillar Alignment Across NovaFin Modules",
+        ["Quantitative Pillar", "Core Quantitative & Financial Concepts", "Implemented Component"],
         course_rows,
-        col_widths_in=[1.08, 3.12, 2.47],
+        col_widths_in=[1.62, 2.75, 2.30],
     )
     rb.add_figure(
         diag_map["D02"],
@@ -323,7 +323,7 @@ def build_chapters_1_to_4(rb: ReportBuilder, ctx: Dict[str, Any], diag_map: Dict
 
     rb.h2("2.3 Quantitative Finance & Machine Learning Theoretical Primer")
     rb.body(
-        "Across all twelve weeks of Machine Learning for Finance, one theme keeps returning: a model prediction is only half the equation. "
+        "Across quantitative finance and applied machine learning, one theme keeps returning: a model prediction is only half the equation. "
         "Whether approving a loan, triaging a fraud alert, or rebalancing a stock portfolio, predictions only create economic value once "
         "embedded inside the asset class's true payoff and risk mechanics. The nine equations gathered below trace that progression from "
         "raw model score to rupee decision, as implemented cleanly inside src/finance_utils.py and verified against unit tests."

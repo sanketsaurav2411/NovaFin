@@ -2,7 +2,7 @@
 
 Place the supplied NovaFin capstone datasets in this folder before running the notebooks in Google Colab.
 
-`src/data_utils.py` automatically resolves **either** the canonical `.csv`/`.zip` names **or** the faculty `_csv_to_txt.txt` export filenames:
+`src/data_utils.py` automatically resolves **either** the canonical `.csv`/`.zip` names **or** the alternative `_csv_to_txt.txt` export filenames:
 
 | # | Canonical Filename | Accepted Alternative Filename(s) | Used By |
 |---:|---|---|---|

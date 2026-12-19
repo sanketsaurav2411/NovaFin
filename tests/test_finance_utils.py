@@ -42,7 +42,7 @@ class TestFinanceUtils(unittest.TestCase):
         self.assertAlmostEqual(sum(rec), 1000.0, places=6)
 
     def test_npv_matches_course_example(self):
-        # Week 3 Session 5 slide example: I0=100, CF=[40,40,40], r=10% -> NPV = -0.5259
+        # Reference DCF validation example: I0=100, CF=[40,40,40], r=10% -> NPV = -0.5259
         npv = compute_project_npv(100.0, [40.0, 40.0, 40.0], 0.10)
         self.assertAlmostEqual(npv, -0.52592036, places=5)
         self.assertAlmostEqual(compute_going_concern_npv(100.0, [40.0, 40.0, 40.0], 0.10, terminal_multiple=0.0), npv)

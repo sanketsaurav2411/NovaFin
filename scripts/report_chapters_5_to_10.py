@@ -89,7 +89,7 @@ def build_chapters_5_to_10(
 
     rb.h2("5.3 Dual-Horizon DCF, BU Economics, WACC Sensitivity & MILP Verification")
     rb.body(
-        "One of the classic corporate finance insights emphasized in class is how truncating cash flows too early penalizes multi-year "
+        "One of the classic corporate finance principles is how truncating cash flows too early penalizes multi-year "
         "platform investments—and why project failure risk should be priced explicitly through Expected NPV rather than artificially padding "
         "WACC. Under a strict three-year cutoff (Terminal Value = 0, WACC = 12%, 25% salvage recovery), just "
         f"{m1['strict_3yr_notv_positive_count']}/180 initiatives ({ctx['m1_raw_npv_pos']}/180 raw NPV, {ctx['m1_enpv_notv_pos']}/180 Two-State "
@@ -387,7 +387,7 @@ def build_chapters_5_to_10(
     )
     rb.callout(
         "Interpreting Realistic Static Churn Signal Alongside Synthetic CLV Structure",
-        "Why doesn't Churn hit the high AUCs sometimes seen in classroom toy datasets? On static demographic and balance snapshots without "
+        "Why doesn't Churn hit the high AUCs sometimes seen in stylized synthetic benchmarks? On static demographic and balance snapshots without "
         "recent login drop-offs or service-interaction logs, Churn_Flag correlates almost at noise levels (|r| ≤ 0.0225), leaving Logistic_Balanced "
         "at a realistic 0.5582 (± 0.0779) CV ROC-AUC and 0.4466 on locked test. By contrast, Ridge_L2 fits Estimated_CLV to R² = 1.0000 "
         "(MAE INR 121.63 vs Mean_Baseline INR 33,550.59) because the synthetic dataset defines CLV as a nearly exact linear combination of "
