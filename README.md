@@ -1,6 +1,7 @@
 # NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support
 
-**IIT Bombay ePGD AI & Data Science — Machine Learning for Finance (MLF) Capstone Project (Group 5)**  
+**IIT Bombay ePGD AI & Data Science — Machine Learning for Finance (MLF) Capstone Project**  
+**Project Owner & Creator:** Sanket Saurav  
 **Authoritative Blueprint:** Corrected 9-Module Assignment Brief (`NovaFin_Group_Capstone_Project_CORRECTED.docx`) & Approved Master Plan (`NovaFin_MLF_Capstone_Master_Plan.docx`)
 
 ---
@@ -41,10 +42,23 @@ MLF_CapstoneProject_v2/
 │   ├── Module_08_Derivatives_Options_Pricing_and_Greeks.ipynb
 │   └── Module_09_Integrated_Capital_Allocation_Board_Recommendation.ipynb
 ├── 05_Results_and_Visualisations/
-│   ├── tables/                                # Populated at Colab runtime (CSV decision tables & m1..m9 JSON summaries)
-│   └── figures/                               # Populated at Colab runtime (publication-quality PNG charts)
+│   ├── FIGURE_CATALOG.md                      # Catalog of diagnostic & publication figures
+│   ├── tables/                                # Verified CSV decision tables & m1..m9 JSON summaries
+│   ├── figures/                               # Colab runtime diagnostic PNG charts (30 plots)
+│   └── figures_publication/                   # Publication 300-DPI Matplotlib charts (18 charts)
+├── 06_Final_Report/
+│   ├── NovaFin_MLF_Capstone_Final_Report.docx # Final report (54 pages, 52 figures, 33 tables, 19 OMML equations)
+│   └── NovaFin_MLF_Capstone_Final_Report.pdf  # Print-ready PDF exported via Microsoft Word
+├── Diagram/                                   # 20 pastel architecture & workflow diagrams (D01–D20)
+├── scripts/
+│   ├── generate_publication_charts.py         # Rebuilds pub_01–pub_18 charts from latest tables/
+│   ├── report_styles.py                       # White-paper pastel DOCX theme & native OMML math converter
+│   ├── report_chapters_1_to_4.py              # Cover, Front Matter & Chapters 1–4
+│   ├── report_chapters_5_to_10.py             # Chapters 5–10 (Modules 1–6)
+│   ├── report_chapters_11_to_15_and_app.py    # Chapters 11–15 (Modules 7–9, MRM, Roadmap) & Appendices A–E
+│   └── build_final_report.py                  # Final Report DOCX orchestrator
 └── tests/
-    └── test_finance_utils.py                  # Unit tests verifying core financial formulas
+    └── test_finance_utils.py                  # Unit tests verifying core financial formulas (7/7 PASS)
 ```
 
 ---
@@ -101,14 +115,29 @@ Key safeguards built directly into code:
      os.environ["NOVAFIN_PROJECT_ROOT"] = "/content/drive/MyDrive/<Your_Folder_Name>"
      ```
 4. **Run All Cells** in order (Modules 1–8, then Module 9).
-5. **Iterative Review (Phase 5):** Save the executed `.ipynb` notebooks (with outputs intact) and share them back for empirical review, diagnostic checks, and completion of all `[Execution-dependent interpretation]` sections.
+5. **Review Outputs:** All executed `.ipynb` notebooks (with outputs intact), exported tables (`05_Results_and_Visualisations/tables/`), and rendered diagnostics (`05_Results_and_Visualisations/figures/`) are already committed in this repository for direct reproducibility.
 
 ---
 
-## 6. Running Formula Unit Tests Locally
+## 6. Verified Headline Results (Latest Run, `seed = 42`)
+
+All 9 notebooks (`190/190` code cells) have been executed cleanly in Google Colab with zero errors, and `tests/test_finance_utils.py` passes **7/7** unit tests.
+
+- **Board Capital Mandate:** `₹1,000.00 Cr` reconciled exactly across 8 sleeves (`Balanced` recommended stance: `₹91.88 Cr` Corporate Lending, `₹245.62 Cr` Retail Lending, `₹200.00 Cr` Digital Banking, `₹150.00 Cr` Wealth Management, `₹50.00 Cr` Equity Investments, `₹0.00 Cr` HFT Pilot, `₹12.50 Cr` Derivatives Hedging, `₹250.00 Cr` Liquidity Reserve).
+- **Base Expected Annual Net Return:** `+₹127.99 Cr` (`12.80%`) with Enterprise Sharpe `1.356` and 95% VaR `₹76.39 Cr`.
+- **Joint Severe Stress Resilience:** `+₹62.14 Cr` (`6.21%`) net profit and `₹1,062.14 Cr` ending capital, cushioned by `+₹10.94 Cr` payoff from 5%-OTM 1-year protective puts.
+
+## 7. Running Formula Unit Tests & Rebuilding Visuals Locally
 
 Core financial formulas (`NPV`, `Expected NPV`, `ECL`, `Fraud Bayes threshold`, `Max Drawdown`, `VaR/CVaR`, `Black–Scholes` put–call parity, and analytical vs finite-difference `Greeks`) are verified by stdlib unit tests:
 
 ```bash
 python -m unittest discover -s tests -v
+```
+
+To regenerate the publication charts or rebuild the final Word report locally from the latest exported tables:
+
+```bash
+python scripts/generate_publication_charts.py
+python scripts/build_final_report.py
 ```

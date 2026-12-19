@@ -1,7 +1,7 @@
 {
   "project_name": "NovaFin Group — ML-Driven Enterprise Financial Strategy, Risk & Decision Support",
   "course": "IIT Bombay ePGD AI & Data Science — Machine Learning for Finance (MLF)",
-  "group": "Group 5",
+  "owner": "Sanket Saurav",
   "random_seed": 42,
   "board_capital_crore": 1000.0,
   "currency_conversions": {

@@ -10,3 +10,17 @@ __pycache__/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Private, media, exam prep, reference-only, and superseded drafts (kept locally)
+07_NovaFin_Director/
+explainer-video-project/
+raw_resources/
+Exam_Prep/
+Module4_Module5_Presentation_QA_Prep.md
+08_Visual_Assets_and_Prompts/
+Diagram/uncropped_diagrams_not_for_report_use_only_for_reference/
+06_Final_Report/* - Copy.*
+06_Final_Report/NovaFin_MLF_Capstone_Complete_Project_Report.*
+06_Final_Report/NovaFin_MLF_Capstone_Report.*
+scripts/build_final_report_part2.py
+scripts/generate_architecture_diagrams.py
